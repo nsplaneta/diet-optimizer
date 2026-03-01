@@ -7,7 +7,7 @@ from openpyxl import Workbook
 from openpyxl.styles import Font, Alignment, Border, Side
 from openpyxl.utils import get_column_letter
 
-API = "http://127.0.0.1:8000"
+API = "https://diet-optimizer-production.up.railway.app"
 
 DAY_TYPES = ["training", "rest"]
 
